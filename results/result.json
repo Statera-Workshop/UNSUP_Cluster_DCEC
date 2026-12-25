@@ -1,0 +1,17 @@
+{
+ "name": "unsb_dcec",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, NMI above random assignment + 0.05",
+ "metric": "NMI",
+ "value": 0.584,
+ "chance": 0.0273,
+ "first10_loss": 0.17748,
+ "last10_loss": 0.10248,
+ "gpu_h": 0.006,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 07:00",
+ "notes": "DCEC (Guo et al. 2017): convolutional autoencoder (64 px, 10-d code), reconstruction pretraining, k-means init, then reconstruction + 0.1 KL(P || Q) (Student-t, target refreshed every 140 steps); ACC 0.470, 36 clusters used; seed 777"
+}
